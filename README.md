@@ -1,14 +1,29 @@
 <img src="assets/header.svg" alt="the hunter's journal — saving apps, hunting bugs" width="100%"/>
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=26&duration=2600&pause=900&color=A02820&center=true&vCenter=true&width=640&height=44&lines=Saving+apps%2C+hunting+bugs.;Carry+on%2C+my+wayward+code.;Stealing+fire+through+math+%26+cinema." alt="Saving apps, hunting bugs."/>
+
+<pre>
+TypeScript • Math • Machine Learning
+Convergence software student
+Calculus by day, cinema by night
+Supernatural • Fight Club • The Dark Knight
+</pre>
+
+[![](https://img.shields.io/badge/@prometheus.wx-ece2cd?style=flat-square&logo=instagram&logoColor=a02820)](https://instagram.com/prometheus.wx)
+[![](https://img.shields.io/badge/@citizen.apk-ece2cd?style=flat-square&logo=instagram&logoColor=a02820)](https://instagram.com/citizen.apk)
+[![](https://img.shields.io/badge/Letterboxd-ece2cd?style=flat-square&logo=letterboxd&logoColor=a02820)](https://letterboxd.com/arkhamite/)
+
+</div>
+
 ### Field notes
 
-> Saving apps, hunting bugs.
 > I build small worlds in the browser — sound, light, and the math underneath
 > them — and chase the truth somewhere between calculus and cinema.
 
 - **Current hunt** — calculus & machine learning
 - **Off the clock** — Supernatural, Fight Club, The Dark Knight
-- **Also stealing fire at** — [@prometheus.wx](https://instagram.com/prometheus.wx)
 
 ### Case files
 
@@ -27,7 +42,8 @@
 
 <div align="center">
 
-*Carry on, my wayward code.*
 *The family business: math, code & cinema.*
+
+<img src="https://komarev.com/ghpvc/?username=arkhamiteuz&label=profile+views&color=a02820&style=flat-square" alt="profile views"/>
 
 </div>
