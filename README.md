@@ -27,12 +27,12 @@ Supernatural • Fight Club • The Dark Knight
 
 ### Case files
 
-| Case | The hunt |
-|---|---|
-| [**roomtone**](https://github.com/arkhamiteuz/roomtone) | Bilingual 2D/3D room acoustics simulator with real-time audio preview |
-| [**lumen-studio**](https://github.com/arkhamiteuz/lumen-studio) | Browser-based 3D studio lighting simulator for photo and video |
-| [**aetheria-observatory**](https://github.com/arkhamiteuz/aetheria-observatory) | Orbital tracker, virtual telescope, and space observatory image archive |
-| [**chess-review**](https://github.com/arkhamiteuz/chess-review) | Personal chess game review — Stockfish ground truth, Maia-3 human findability, Decision-1 motif tags, Luna coach notes |
+| Case | The hunt | Preview |
+|---|---|---|
+| [**roomtone**](https://github.com/arkhamiteuz/roomtone) | Bilingual 2D/3D room acoustics simulator with real-time audio preview | [Live demo](https://arkhamiteuz.github.io/roomtone/) |
+| [**lumen-studio**](https://github.com/arkhamiteuz/lumen-studio) | Browser-based 3D studio lighting simulator for photo and video | [Live demo](https://arkhamiteuz.github.io/lumen-studio/) |
+| [**aetheria-observatory**](https://github.com/arkhamiteuz/aetheria-observatory) | Orbital tracker, virtual telescope, and space observatory image archive | [Live demo](https://arkhamiteuz.github.io/aetheria-observatory/) |
+| [**chess-review**](https://github.com/arkhamiteuz/chess-review) | Personal chess game review — Stockfish ground truth, Maia-3 human findability, Decision-1 motif tags, Luna coach notes | [Screenshot](https://github.com/arkhamiteuz/chess-review#preview) |
 
 ### The arsenal
 
