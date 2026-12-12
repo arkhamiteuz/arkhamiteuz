@@ -31,10 +31,12 @@ Supernatural • Fight Club • The Dark Knight
 |---|---|
 | [**roomtone**](https://github.com/arkhamiteuz/roomtone) | Bilingual 2D/3D room acoustics simulator with real-time audio preview |
 | [**lumen-studio**](https://github.com/arkhamiteuz/lumen-studio) | Browser-based 3D studio lighting simulator for photo and video |
+| [**chess-review**](https://github.com/arkhamiteuz/chess-review) | Personal chess game review — Stockfish ground truth, Maia-3 human findability, Decision-1 motif tags, Luna coach notes |
 
 ### The arsenal
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-ece2cd?style=flat-square&logo=typescript&logoColor=a02820)
+![Python](https://img.shields.io/badge/Python-ece2cd?style=flat-square&logo=python&logoColor=a02820)
 ![Git](https://img.shields.io/badge/Git-ece2cd?style=flat-square&logo=git&logoColor=a02820)
 ![GitHub](https://img.shields.io/badge/GitHub-ece2cd?style=flat-square&logo=github&logoColor=2a2018)
 
